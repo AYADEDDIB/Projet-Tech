@@ -1,0 +1,38 @@
+year;site_no;site;date;tillage
+2000;1;Kannemoor;NA;autumn ploughing
+2000;1;Kannemoor;NA;rotary harrow
+2000;1;Kannemoor;2000-04;seedbed combination
+2000;2;Reutershof;1999-08-20;autumn ploughing
+2000;3;Suderburg;2000-04;spring ploughing
+2000;4;Hamersleben;2000-04-07;grubber
+2000;5;Wörbzig;1999-09-24;grubber
+2000;5;Wörbzig;2000-04-03;Cambridge roller
+2000;6;Harste;1999-11-03;autumn ploughing
+2000;6;Harste;2000-04-08;seedbed combination
+2000;7;Friemar;2000-04-05;seedbed combination
+2000;8;Kelz;2000-01-01;spring ploughing
+2000;8;Kelz;2000-04-07;grubber
+2000;8;Kelz;2000-04-08;rotary harrow/seedbed combination
+2000;9;Heuchelheim;NA;autumn ploughing
+2000;9;Heuchelheim;2000-03;rotary harrow
+2000;10;Euerhausen;NA;autumn ploughing
+2000;10;Euerhausen;2000-03-24;seedbed combination
+2000;11;Plattling;2000-04-10;seedbed combination
+2001;1;Kannemoor;NA;autumn ploughing
+2001;1;Kannemoor;2001-04-22;seedbed combination (2x)
+2001;2;Reutershof;2001-04-05;mulch seeding
+2001;3;Suderburg;2001-03-26;spring ploughing
+2001;4;Hamersleben;2000-10-30;autumn ploughing
+2001;5;Wörbzig;2000-10-28;autumn ploughing
+2001;5;Wörbzig;2001-04-12;seedbed combination
+2001;6;Harste;2000-10-25;autumn ploughing
+2001;6;Harste;2001-04-23;seedbed combination
+2001;7;Friemar;2001-04-04;seedbed combination
+2001;8;Kelz;2000-12-01;autumn ploughing
+2001;8;Kelz;2001-04-13;grubber
+2001;8;Kelz;2001-04-14;rotary harrow/seedbed combination
+2001;9;Heuchelheim;NA;autumn ploughing
+2001;9;Heuchelheim;2001-04-05;rotary harrow
+2001;10;Euerhausen;2000-10-01;autumn ploughing
+2001;10;Euerhausen;2001-04-02;seedbed combination
+2001;11;Plattling;2001-04-25;seedbed combination

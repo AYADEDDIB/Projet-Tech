@@ -1,0 +1,15 @@
+year,site_no,site,trial,date,irrigation,_source,_timestamp,_batch_id
+2000,3,Suderburg,3_2,2000-07-03,25,7_irrigation.csv,2026-03-18T01:39:02.078626,batch_001
+2000,3,Suderburg,3_2,2000-08-10,25,7_irrigation.csv,2026-03-18T01:39:02.078626,batch_001
+2000,3,Suderburg,3_2,2000-08-23,25,7_irrigation.csv,2026-03-18T01:39:02.078626,batch_001
+2000,3,Suderburg,3_2,2000-09-06,25,7_irrigation.csv,2026-03-18T01:39:02.078626,batch_001
+2000,5,Wörbzig,5_2,2000-07-21,28,7_irrigation.csv,2026-03-18T01:39:02.078626,batch_001
+2000,5,Wörbzig,5_2,2000-08-04,30,7_irrigation.csv,2026-03-18T01:39:02.078626,batch_001
+2001,3,Suderburg,3_4,2001-07-19,30,7_irrigation.csv,2026-03-18T01:39:02.078626,batch_001
+2001,3,Suderburg,3_4,2001-08-03,25,7_irrigation.csv,2026-03-18T01:39:02.078626,batch_001
+2001,5,Wörbzig,5_4,2001-08-16,36,7_irrigation.csv,2026-03-18T01:39:02.078626,batch_001
+2001,9,Heuchelheim,9_3,2001-07-09,25,7_irrigation.csv,2026-03-18T01:39:02.078626,batch_001
+2001,9,Heuchelheim,9_3,2001-07-21,40,7_irrigation.csv,2026-03-18T01:39:02.078626,batch_001
+2001,9,Heuchelheim,9_3,2001-08-04,40,7_irrigation.csv,2026-03-18T01:39:02.078626,batch_001
+2001,9,Heuchelheim,9_3,2001-08-18,40,7_irrigation.csv,2026-03-18T01:39:02.078626,batch_001
+2001,9,Heuchelheim,9_3,2001-08-30,25,7_irrigation.csv,2026-03-18T01:39:02.078626,batch_001
